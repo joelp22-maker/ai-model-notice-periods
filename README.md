@@ -1,6 +1,6 @@
 # How much notice AI providers give before switching a model off
 
-Of 1,119 model retirement records read from 24 providers' own pages, 292 state both
+Of 1,147 model retirement records read from 24 providers' own pages, 292 state both
 the date the retirement was announced and the date the model was switched off. The median
 gap is **92 days**. It runs from 0 days to 724, and the median differs by a factor of
 thirteen between providers: OpenAI 182 days over 129 models, Mistral AI 92 over 48,
@@ -32,7 +32,7 @@ them and none is guessed at**. They are in the per-model file with the reason in
 
 | File | Rows | What a row is |
 |---|---|---|
-| [`model-notice-periods.csv`](model-notice-periods.csv) | 1,119 | one model: the two dates as the provider printed them, as ISO dates, the days between them, the replacement model, our record, the provider's page and the sentence on it |
+| [`model-notice-periods.csv`](model-notice-periods.csv) | 1,147 | one model: the two dates as the provider printed them, as ISO dates, the days between them, the replacement model, our record, the provider's page and the sentence on it |
 | [`by-provider.csv`](by-provider.csv) | 24 | one provider: how many models, how many carry both dates, and its shortest, median and longest notice |
 
 ```
@@ -57,7 +57,7 @@ day: ...`, `not a date we can read: ...`). A reason, never a zero and never a gu
 Two further cautions a reader of these medians needs. A median over 129 OpenAI models and
 one over a single Cerebras model are not comparable, which is why
 `models_with_both_dates` is printed beside every median. And the 292 models that carry
-both dates are not a random sample of the 1,119: a provider that publishes an
+both dates are not a random sample of the 1,147: a provider that publishes an
 announcement date at all is a provider that chose to, so these figures describe the
 notice **that was documented**, not the notice every customer got.
 
