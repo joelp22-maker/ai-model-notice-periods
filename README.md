@@ -1,14 +1,14 @@
 # How much notice AI providers give before switching a model off
 
-Of 1,147 model retirement records read from 24 providers' own pages, 292 state both
+Of 1,206 model retirement records read from 24 providers' own pages, 293 state both
 the date the retirement was announced and the date the model was switched off. The median
 gap is **92 days**. It runs from 0 days to 724, and the median differs by a factor of
-thirteen between providers: OpenAI 182 days over 129 models, Mistral AI 92 over 48,
+thirteen between providers: OpenAI 182 days over 130 models, Mistral AI 92 over 48,
 IBM watsonx.ai 92 over 18, Anthropic 63 over 21, Groq 23 over 27, SambaNova 14 over 16.
 
 | Provider | Models with both dates | Shortest notice | Median | Longest notice |
 |---|---|---|---|---|
-| OpenAI | 129 | 3 days (`code-cushman-001`) | 182 | 724 (`gpt-4-32k-0314`) |
+| OpenAI | 130 | 3 days (`code-cushman-001`) | 182 | 724 (`gpt-4-32k-0314`) |
 | Mistral AI | 48 | 0 (`open-codestral-mamba`) | 92 | 198 (`mistral-large-2402`) |
 | Groq | 27 | 7 (`deepseek-r1-distill-llama-70b-specdec`) | 23 | 91 (`llama3-70b-8192`) |
 | Anthropic | 21 | 60 (`claude-3-haiku-20240307`) | 63 | 189 (`claude-3-opus-20240229`) |
@@ -20,9 +20,9 @@ IBM watsonx.ai 92 over 18, Anthropic 63 over 21, Groq 23 over 27, SambaNova 14 o
 | xAI | 1 | 61 | 61 | 61 |
 | Cerebras | 1 | 0 | 0 | 0 |
 
-Thirteen further providers in the register — Together AI (207 models), Microsoft Azure /
-Foundry (195), Alibaba Cloud Model Studio (118), the Gemini Developer API (66), AWS
-Bedrock (55), Vertex AI (55), Oracle's two OCI listings, Databricks, Moonshot AI, Nebius
+Thirteen further providers in the register — Together AI (261 models), Microsoft Azure /
+Foundry (197), Alibaba Cloud Model Studio (118), the Gemini Developer API (76), AWS
+Bedrock (71), Vertex AI (57), Oracle's two OCI listings, Databricks, Moonshot AI, Nebius
 Token Factory, DeepSeek and GitHub Copilot — publish a shutdown date without an announcement
 date on the page we read, or no date at all, so **no notice period can be computed for
 them and none is guessed at**. They are in the per-model file with the reason in
@@ -54,10 +54,10 @@ says `_ours` on every computed column. A row that cannot carry the subtraction c
 empty cell and the reason in `notice_days_note` (`no date published`, `month only, no
 day: ...`, `not a date we can read: ...`). A reason, never a zero and never a guess.
 
-Two further cautions a reader of these medians needs. A median over 129 OpenAI models and
+Two further cautions a reader of these medians needs. A median over 130 OpenAI models and
 one over a single Cerebras model are not comparable, which is why
-`models_with_both_dates` is printed beside every median. And the 292 models that carry
-both dates are not a random sample of the 1,147: a provider that publishes an
+`models_with_both_dates` is printed beside every median. And the 293 models that carry
+both dates are not a random sample of the 1,206: a provider that publishes an
 announcement date at all is a provider that chose to, so these figures describe the
 notice **that was documented**, not the notice every customer got.
 
