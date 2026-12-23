@@ -1,7 +1,7 @@
 provider,models_in_register,models_with_both_dates,models_recorded_retired,shortest_notice_days_ours,shortest_notice_model,median_notice_days_ours,longest_notice_days_ours,longest_notice_model,last_read
 Together AI,261,0,0,,,,,,2026-12-20
 Microsoft Azure / Foundry,197,0,64,,,,,,2026-12-20
-OpenAI,130,130,107,3,code-cushman-001,182,724,gpt-4-32k-0314,2026-12-20
+OpenAI,130,129,107,3,code-cushman-001,182,724,gpt-4-32k-0314,2026-12-20
 Alibaba Cloud Model Studio,118,0,118,,,,,,2026-12-20
 Google (Gemini Developer API),76,0,0,,,,,,2026-12-20
 AWS Bedrock,71,0,0,,,,,,2026-12-20
@@ -9,7 +9,7 @@ Google (Vertex AI),57,0,28,,,,,,2026-12-20
 Mistral AI,48,48,42,0,open-codestral-mamba,92,198,mistral-large-2402,2026-12-20
 Anthropic,40,21,20,60,claude-3-haiku-20240307,63,189,claude-3-opus-20240229,2026-12-20
 Groq,36,27,0,7,deepseek-r1-distill-llama-70b-specdec,23,91,llama3-70b-8192,2026-12-20
-Databricks,23,0,22,,,,,,2026-12-20
+Databricks,25,0,22,,,,,,2026-12-20
 Oracle (OCI Generative AI — on-demand mode),23,0,23,,,,,,2026-12-20
 IBM watsonx.ai,18,18,0,31,meta-llama/llama-3-2-90b-vision-instruct,92,249,ibm/slate-125m-english-rtrvr-v2,2026-12-20
 SambaNova,18,16,0,0,gemma-3-12b-it,14,30,MiniMax-M2.7,2026-12-20
